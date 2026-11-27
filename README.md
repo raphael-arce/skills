@@ -1,6 +1,6 @@
 # skills
 
-Some (random?) Claude Code skills.
+Some Claude Code skills I wrote.
 
 ## Install
 
