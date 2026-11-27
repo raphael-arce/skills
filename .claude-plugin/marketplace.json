@@ -1,0 +1,11 @@
+{
+  "name": "raphael-arce",
+  "owner": { "name": "Raphael Arce" },
+  "plugins": [
+    {
+      "name": "raphael-skills",
+      "source": "./",
+      "description": "Raphael Arce's Claude Code skills."
+    }
+  ]
+}
