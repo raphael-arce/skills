@@ -23,6 +23,6 @@ argument-hint: <youtube-url> [lang,lang]
    **TL;DR:** 2–3 sentences.
 
    **Key points:**
-   - 3–7 bullets with concrete claims, facts or advice (not vague topics).
+   - One bullet per key takeaway: concrete claims, facts or advice (not vague topics). Let the video's content set the count; don't pad or cut.
 
 Be direct and specific. Auto-generated captions contain transcription errors; read past them. Keep the transcript in context so the user can ask follow-up questions about the video.
